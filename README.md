@@ -1,4 +1,4 @@
-Project - 1
+## Project - 1 ##
 Elastic Beanstalk Deployment with RDS Integration
 Overview
 This project demonstrates how to deploy an application using AWS Elastic Beanstalk with an RDS MySQL database backend. The setup also verifies connectivity between the EC2 instance and the RDS database using a test script.
@@ -87,7 +87,7 @@ Script Output (db_test.sh)
 <img width="1299" height="415" alt="image" src="https://github.com/user-attachments/assets/abec1b2c-2c38-49cf-a81f-046f0201984f" />
 
 
-Project – 2
+## Project – 2 ##
 EC2 Instance Launch with Enforced Tagging Policy
 Objective
 Enforce mandatory tags on every EC2 instance at launch to improve identification, accountability, and cost management. The policy must:
@@ -164,7 +164,7 @@ Name: Deny-RunInstances-Required-Tags.
 •
 Save, then attach to the IAM user/role that launches instances.
 
-Project – 3
+## Project – 3 ##
 3-Tier Infrastructure Deployment Using Terraform Modules
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f637a932-f74d-421b-9eff-55626d2a731f" />
 
@@ -466,7 +466,7 @@ Submit-form
 
 Github Link: https://github.com/Aniket2699/Terraform-AWS-3-Tier.git
 
-Project - 4
+## Project - 4 ##
 ECR Image Push Automation with Lambda, DynamoDB, SNS, and S3
 This project automates the process of handling Docker image pushes to Amazon ECR using AWS EventBridge and AWS Lambda. When a new image is pushed, it automatically:
 1.
@@ -590,7 +590,7 @@ SNS Email-json Notification
 Github - Repo Link :
 https://github.com/Aniket2699/automated-docker-ecr-deployment.git
 
-Project – 5
+## Project – 5 ##
 Flask-Based Student Registration Web Application
 Project Overview
 This project is a Flask-based Student Registration System that allows users to:
